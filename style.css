@@ -1,0 +1,30 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+}
+
+header{
+    padding: 45px 171px;
+    background-color: white;
+    border-bottom: 2px solid white;
+}
+
+header .contein{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav i{
+    color: red;
+}
+
+nav{
+    font-size: 36px;
+    font-weight:700px;
+}
